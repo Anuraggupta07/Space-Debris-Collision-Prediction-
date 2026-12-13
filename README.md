@@ -94,7 +94,7 @@ The notebooks currently load data from absolute Windows paths (`C:\Users\...\Dat
 ## Contributors
 
 - Anurag Gupta ([@Anuraggupta07](https://github.com/Anuraggupta07))
-- [@LawsGuard](https://github.com/LawsGuard)
+- Anshul Sajit ([@LawsGuard](https://github.com/LawsGuard)
 
 ## License
 
